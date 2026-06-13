@@ -1,0 +1,194 @@
+{
+  "Apple___Apple_scab": {
+    "cure": "Apply fungicides like mancozeb and remove fallen leaves.",
+    "season": "Common in spring with moist conditions.",
+    "products": ["Mancozeb 75% WP", "Bonide Fung-onil", "Garden Safe Fungicide3"]
+  },
+  "Apple___Black_rot": {
+    "cure": "Prune infected branches and apply fungicide like Captan.",
+    "season": "Occurs in warm, humid conditions during late spring to early summer.",
+    "products": ["BioAdvanced Fruit Tree Spray", "Bonide Copper Fungicide", "Southern Ag Fungicide"]
+  },
+  "Apple___Cedar_apple_rust": {
+    "cure": "Use fungicides and remove nearby cedar trees if possible.",
+    "season": "Most active in spring with wet weather.",
+    "products": ["Immunox Fungicide", "Copper Soap Fungicide", "Serenade Garden"]
+  },
+  "Apple___healthy": {
+    "cure": "No treatment needed.",
+    "season": "Maintain good hygiene and irrigation practices.",
+    "products": ["Neem Oil Spray", "Compost Fertilizer", "Organic Mulch"]
+  },
+  "Blueberry___healthy": {
+    "cure": "No disease detected. Maintain plant with balanced fertilizers.",
+    "season": "Grows well in spring and early summer.",
+    "products": ["Miracle-Gro Fertilizer", "Espoma Berry-Tone", "Soil Acidifier"]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "cure": "Use sulfur-based fungicides and prune infected parts.",
+    "season": "Common in dry, warm conditions.",
+    "products": ["Sulfur Plant Fungicide", "Bonide Sulfur", "Natural Guard"]
+  },
+  "Cherry_(including_sour)___healthy": {
+    "cure": "No disease detected. Apply mulch and organic compost regularly.",
+    "season": "Favors late spring to early summer.",
+    "products": ["Compost Tea", "Cherry Tree Fertilizer", "Organic Mulch"]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "cure": "Apply fungicides like strobilurins and rotate crops annually.",
+    "season": "Worsens in wet and humid conditions.",
+    "products": ["Strobilurin Fungicide", "Quadris", "Headline SC"]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "cure": "Use resistant hybrids and foliar fungicides.",
+    "season": "Appears during warm, moist summer conditions.",
+    "products": ["Propiconazole Spray", "Rust Guard", "Plant Doctor Fungicide"]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "cure": "Apply fungicides and plant resistant varieties.",
+    "season": "Spreads in cool, wet weather.",
+    "products": ["Fungonil Fungicide", "Northern Blight Guard", "Chlorothalonil"]
+  },
+  "Corn_(maize)___healthy": {
+    "cure": "No disease present. Continue fertilizing and watering properly.",
+    "season": "Thrives during late spring and early summer.",
+    "products": ["Nitrogen Fertilizer", "Compost Blend", "Corn Booster"]
+  },
+  "Grape___Black_rot": {
+    "cure": "Prune vines, apply myclobutanil or mancozeb fungicides.",
+    "season": "Spreads during warm, wet seasons.",
+    "products": ["Myclobutanil Spray", "Bonide Fung-onil", "Fruit Tree Spray"]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "cure": "Remove infected vines and improve air circulation.",
+    "season": "Thrives in warm and dry conditions.",
+    "products": ["Copper-Based Fungicide", "Pruning Shears", "Fungicide Dust"]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "cure": "Apply Bordeaux mixture or other copper fungicides.",
+    "season": "More common during humid seasons.",
+    "products": ["Bordeaux Mix", "Copper Soap Spray", "Fungal Shield"]
+  },
+  "Grape___healthy": {
+    "cure": "Maintain regular pruning and monitor for signs of mildew.",
+    "season": "Ideal growth during early summer.",
+    "products": ["Grape Fertilizer", "Drip Irrigation", "Mulch Sheets"]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "cure": "No cure; control psyllids and remove infected trees.",
+    "season": "Can affect any season due to its bacterial nature.",
+    "products": ["Imidacloprid Insecticide", "Citrus Tree Spray", "Neem Oil"]
+  },
+  "Peach___Bacterial_spot": {
+    "cure": "Use copper-based bactericides and resistant varieties.",
+    "season": "Active in warm and wet weather.",
+    "products": ["Copper Oxychloride", "Organic Peach Guard", "Bactericide Spray"]
+  },
+  "Peach___healthy": {
+    "cure": "Regular care with organic fertilizers and mulching.",
+    "season": "Best in late spring to early summer.",
+    "products": ["Fruit Tree Food", "Compost Blend", "Neem Fertilizer"]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "cure": "Apply copper sprays and avoid overhead watering.",
+    "season": "Favors warm, moist environments.",
+    "products": ["Copper Fungicide", "Pepper Guard", "Bacterial Blight Spray"]
+  },
+  "Pepper,_bell___healthy": {
+    "cure": "No symptoms. Maintain adequate sunlight and spacing.",
+    "season": "Grows well in summer and early fall.",
+    "products": ["Vegetable Fertilizer", "Bone Meal", "Organic Compost"]
+  },
+  "Potato___Early_blight": {
+    "cure": "Use chlorothalonil or mancozeb fungicides.",
+    "season": "Thrives in warm, humid conditions.",
+    "products": ["Chlorothalonil Spray", "Daconil Fungicide", "Potato Shield"]
+  },
+  "Potato___Late_blight": {
+    "cure": "Use fungicides with fluazinam and rotate crops yearly.",
+    "season": "Severe in cool, moist conditions.",
+    "products": ["Fluazinam Fungicide", "Blight Ban", "Potato Protector"]
+  },
+  "Potato___healthy": {
+    "cure": "Healthy crop. Maintain soil nutrients and pest control.",
+    "season": "Ideal in well-drained soil during spring.",
+    "products": ["Potato Fertilizer", "Neem Spray", "Mulch"]
+  },
+  "Raspberry___healthy": {
+    "cure": "No visible infection. Prune regularly and mulch well.",
+    "season": "Favors cool and sunny conditions.",
+    "products": ["Berry Fertilizer", "Mulch Film", "Drip Irrigation Kit"]
+  },
+  "Soybean___healthy": {
+    "cure": "Healthy. Maintain nitrogen-fixing bacteria and water levels.",
+    "season": "Grows in summer and early fall.",
+    "products": ["Rhizobium Inoculant", "Balanced Fertilizer", "Organic Compost"]
+  },
+  "Squash___Powdery_mildew": {
+    "cure": "Apply sulfur-based fungicides and improve ventilation.",
+    "season": "Spreads quickly in warm, dry environments.",
+    "products": ["Sulfur Dust", "Powdery Mildew Cure", "Neem Oil"]
+  },
+  "Strawberry___Leaf_scorch": {
+    "cure": "Remove infected leaves and use copper-based fungicides.",
+    "season": "Worsens during humid and rainy seasons.",
+    "products": ["Copper Spray", "Leaf Scorch Cure", "Mulching Straw"]
+  },
+  "Strawberry___healthy": {
+    "cure": "No signs of disease. Use straw mulch and maintain hydration.",
+    "season": "Flourishes in spring and early summer.",
+    "products": ["Strawberry Booster", "Mulch Mat", "Berry-Tone Fertilizer"]
+  },
+  "Tomato___Bacterial_spot": {
+    "cure": "Use copper-based fungicides and rotate crops.",
+    "season": "Appears in warm and humid conditions.",
+    "products": ["Copper Spray", "Tomato Blight Cure", "Blight Guard"]
+  },
+  "Tomato___Early_blight": {
+    "cure": "Apply fungicides like chlorothalonil and improve soil drainage.",
+    "season": "Widespread in warm and wet environments.",
+    "products": ["Chlorothalonil Fungicide", "Fung-onil", "Tomato Disease Control"]
+  },
+  "Tomato___Late_blight": {
+    "cure": "Use fungicides like metalaxyl and ensure proper drainage.",
+    "season": "Common in cool, moist conditions.",
+    "products": ["Metalaxyl Fungicide", "Blight Fix", "Tomato Saver"]
+  },
+  "Tomato___Leaf_Mold": {
+    "cure": "Use chlorothalonil sprays and increase air circulation.",
+    "season": "Spreads in humid, shaded environments.",
+    "products": ["Chlorothalonil Spray", "Leaf Mold Cure", "Greenhouse Guard"]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "cure": "Apply mancozeb or copper-based fungicides.",
+    "season": "Favored by humid, warm climates.",
+    "products": ["Mancozeb Fungicide", "Copper Fungicide", "Tomato Defender"]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "cure": "Use miticides or neem oil. Spray water to dislodge mites.",
+    "season": "Dry and warm weather favors their spread.",
+    "products": ["Neem Oil Spray", "Spider Mite Killer", "Insecticidal Soap"]
+  },
+  "Tomato___Target_Spot": {
+    "cure": "Use strobilurin-based fungicides and crop rotation.",
+    "season": "Occurs during hot and humid weather.",
+    "products": ["Strobilurin Spray", "Target Spot Cure", "Tomato Guard"]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "cure": "Remove infected plants and control whitefly vectors.",
+    "season": "Spreads in warm, dry weather.",
+    "products": ["Yellow Leaf Curl Resistant Seeds", "Whitefly Trap", "Insecticide Spray"]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "cure": "Destroy infected plants and sanitize tools regularly.",
+    "season": "Can persist in any season due to its viral nature.",
+    "products": ["Virus-Free Seeds", "Tool Sterilizer", "Neem Insect Spray"]
+  },
+  "Tomato___healthy": {
+    "cure": "Healthy crop. Maintain adequate nutrients and irrigation.",
+    "season": "Best in spring to early summer.",
+    "products": ["Tomato Fertilizer", "Compost", "Epsom Salt Spray"]
+  }
+}
+
+
